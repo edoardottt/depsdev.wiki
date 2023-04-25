@@ -1,0 +1,1 @@
+- https://github.com/spf13/cobra/blob/main/shell_completions.md
